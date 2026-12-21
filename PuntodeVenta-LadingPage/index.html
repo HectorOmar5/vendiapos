@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VendiaPOS — Sistema Punto de Venta y Soporte Técnico</title>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- EmailJS SDK v4 -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./img/VendiaPOS_.png">
+</head>
+
+<body class="promo">
+
+    <header>
+        <!-- <div class="logo">
+            <i data-lucide="store" style="color:#38bdf8; width:26px; height:26px;"></i>
+            Vendia<span>POS</span>
+        </div> -->
+        <div class="logo">
+            <img src="./img/VendiaPOS.png" alt="Logo VendiaPOS" style="width:30px; height:30px; object-fit:contain;">
+            Vendia<span>POS</span>
+        </div>
+
+        <nav>
+            <a href="#funciones">Funciones</a>
+            <a href="#planes">Licencias</a>
+            <a href="#como-funciona">Instalación</a>
+            <a href="#soporte">Soporte Técnico</a>
+            <a href="#descargar" class="btn-nav">
+                <i data-lucide="download" class="icon-inline"></i>Descargar Gratis
+            </a>
+        </nav>
+    </header>
+
+    <section class="hero" id="descargar">
+        <div class="badge">
+            <i data-lucide="shield-check" class="icon-inline"></i>VERSIÓN 1.0 • PRUEBA GRATUITA POR 30 DÍAS
+        </div>
+        <h1>Cobra más rápido, controla tu inventario y cuadra tu caja sin complicaciones.</h1>
+        <p>El sistema Punto de Venta ligero y offline para tiendas de abarrotes, papelerías, minisúper y comercios en
+            Windows. Sin depender de Internet para vender.</p>
+
+        <div class="cta-group">
+            <a href="./Instalador_VendiaPOS_v1.0.exe" download="Instalador_VendiaPOS_v1.0.exe" class="btn-primary"
+                onclick="document.getElementById('aviso-descarga').style.display='flex';">
+                <i data-lucide="download" class="icon-btn"></i>Descargar Instalador (v1.0)
+            </a>
+
+            <a href="#soporte" class="btn-secondary">
+                <i data-lucide="life-buoy" class="icon-btn"></i>Centro de Soporte Técnico
+            </a>
+        </div>
+
+        <div id="aviso-descarga"
+            style="display:none; justify-content:center; align-items:center; gap:6px; margin-top:14px; color:#4ade80; font-weight:700; font-size:0.95rem;">
+            <i data-lucide="check-circle-2" style="width:18px; height:18px;"></i>
+            <span>Descarga iniciada. Revisa tu carpeta de Descargas y ejecuta el instalador.</span>
+        </div>
+
+        <div class="hero-note">Compatible con Windows 10 y Windows 11 (64 bits) • Incluye 30 días de prueba completa
+        </div>
+
+        <div class="preview-box">
+            <div class="preview-bar">
+                <span>MI NEGOCIO | TURNO #1 | ADMIN</span>
+                <span>[F2] Buscar • [F3] Inventario • [F4] Corte • [F12] Cobrar</span>
+            </div>
+            <div class="preview-body">
+                <table class="preview-table">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Descripción del Producto</th>
+                            <th>Precio Unit.</th>
+                            <th>Cant.</th>
+                            <th>Importe</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>7501055300075</td>
+                            <td>Refresco Cola 600ml</td>
+                            <td>$18.00</td>
+                            <td>2</td>
+                            <td>$36.00</td>
+                        </tr>
+                        <tr>
+                            <td>GRANEL-01</td>
+                            <td>Frijol Negro a Granel (Kg)</td>
+                            <td>$38.00</td>
+                            <td>0.500</td>
+                            <td>$19.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="preview-footer">
+                    <span>Artículos en ticket: 3</span>
+                    <div>
+                        <span style="font-size:0.9rem; color:#64748b; margin-right:10px;">TOTAL A PAGAR:</span>
+                        <span class="preview-total">$55.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="funciones">
+        <div class="section-title">
+            <h2>Todo lo que tu mostrador necesita en un solo programa</h2>
+            <p>Diseñado para trabajar con teclado, lector de código de barras e impresoras térmicas de 58mm y 80mm.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon"><i data-lucide="zap"></i></div>
+                <h3>Ventas Ultra Rápidas</h3>
+                <p>Escaneo instantáneo, multiplicadores por cantidad (ej. <code>5*codigo</code>), venta a granel por
+                    peso y cobro con tecla rápida <strong>F12</strong>.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i data-lucide="package"></i></div>
+                <h3>Inventario e Importación Excel</h3>
+                <p>Controla existencias, precios de compra/venta y carga o actualiza cientos de productos masivamente
+                    desde archivos <code>.xlsx</code>.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i data-lucide="printer"></i></div>
+                <h3>Tickets y Cajón de Dinero</h3>
+                <p>Impresión directa ESC/POS en impresoras térmicas de 58mm y 80mm con apertura automática de cajón y
+                    reimpresión de tickets.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i data-lucide="wallet"></i></div>
+                <h3>Cortes de Caja por Turno</h3>
+                <p>Arqueo individual por cajero con registro de entradas/salidas de efectivo, utilidad estimada e
+                    historial imprimible por fecha.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i data-lucide="users"></i></div>
+                <h3>Cajeros y Permisos</h3>
+                <p>Crea cuentas para tus empleados con PIN individual y protege la configuración fiscal, respaldos y
+                    borrado de datos solo para el Administrador.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i data-lucide="database-backup"></i></div>
+                <h3>Créditos (Fiado) y Respaldos</h3>
+                <p>Lleva el estado de cuenta y abonos de tus clientes frecuentes, además de respaldos automáticos y
+                    exportables a memoria USB.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-bg" id="planes">
+        <div class="section-title">
+            <h2>Planes de Licencia Flexible</h2>
+            <p>Descarga e instala gratis por 30 días. Cuando estés listo, activa tu equipo sin perder ninguno de tus
+                datos.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="price-card">
+                <h3>Plan Trimestral</h3>
+                <div class="price">
+                    <del class="price-old">$350</del>
+                    <span class="price-normal">$350</span>
+                    <span class="price-promo">$150</span>
+                    <span>MXN / 3 meses</span>
+                </div>
+                <ul>
+                    <li><i data-lucide="check" class="check-icon"></i>Licencia vinculada a tu PC</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Ventas, inventario y cortes ilimitados</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Impresión térmica 58mm y 80mm</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Soporte técnico por correo</li>
+                </ul>
+                <button type="button" class="btn-plan btn-transferencia"
+                    onclick="abrirModalTransferencia('Plan Trimestral (3 meses)', obtenerPrecioVigente('350', '150'))">
+                    <i data-lucide="landmark" class="icon-inline"></i>Pagar por Transferencia
+                </button>
+                <a href="https://wa.me/5215623620011?text=Hola,%20quiero%20activar%20el%20Plan%20Trimestral%20(3%20meses)%20de%20VendiaPOS"
+                    target="_blank" class="btn-plan" style="margin-top:0.55rem;">
+                    <i data-lucide="message-circle" class="icon-inline"></i>Comprar por WhatsApp
+                </a>
+            </div>
+
+            <div class="price-card featured">
+                <div class="ribbon">MÁS POPULAR</div>
+                <h3>Plan Semestral</h3>
+                <div class="price">
+                    <del class="price-old">$600</del>
+                    <span class="price-normal">$600</span>
+                    <span class="price-promo">$350</span>
+                    <span>MXN / 6 meses</span>
+                </div>
+                <ul>
+                    <li><i data-lucide="check" class="check-icon"></i>Todo lo del plan trimestral</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Ahorro frente al pago trimestral</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Actualizaciones incluidas</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Soporte técnico prioritario</li>
+                </ul>
+                <button type="button" class="btn-plan btn-transferencia"
+                    onclick="abrirModalTransferencia('Plan Semestral (6 meses)', obtenerPrecioVigente('600', '350'))">
+                    <i data-lucide="landmark" class="icon-inline"></i>Pagar por Transferencia
+                </button>
+                <a href="https://wa.me/5215623620011?text=Hola,%20quiero%20activar%20el%20Plan%20Semestral%20(6%20meses)%20de%20VendiaPOS"
+                    target="_blank" class="btn-plan" style="margin-top:0.55rem;">
+                    <i data-lucide="message-circle" class="icon-inline"></i>Comprar por WhatsApp
+                </a>
+            </div>
+
+            <div class="price-card">
+                <h3>Plan Anual</h3>
+                <div class="price">
+                    <del class="price-old">$1,000</del>
+                    <span class="price-normal">$1,000</span>
+                    <span class="price-promo">$600</span>
+                    <span>MXN / 12 meses</span>
+                </div>
+                <ul>
+                    <li><i data-lucide="check" class="check-icon"></i>1 año completo de operación</li>
+                    <li><i data-lucide="check" class="check-icon"></i>El mejor precio por mes</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Actualizaciones incluidas</li>
+                    <li><i data-lucide="check" class="check-icon"></i>Asistencia remota en configuración</li>
+                </ul>
+                <button type="button" class="btn-plan btn-transferencia"
+                    onclick="abrirModalTransferencia('Plan Anual (12 meses)', obtenerPrecioVigente('1,000', '600'))">
+                    <i data-lucide="landmark" class="icon-inline"></i>Pagar por Transferencia
+                </button>
+                <a href="https://wa.me/5215623620011?text=Hola,%20quiero%20activar%20el%20Plan%20Anual%20(12%20meses)%20de%20VendiaPOS"
+                    target="_blank" class="btn-plan" style="margin-top:0.55rem;">
+                    <i data-lucide="message-circle" class="icon-inline"></i>Comprar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona">
+        <div class="section-title">
+            <h2>¿Cómo empezar en 3 minutos?</h2>
+            <p>No necesitas conocimientos técnicos ni configuraciones de servidor.</p>
+        </div>
+
+        <div class="steps">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <h3>Descarga e Instala</h3>
+                <p>Ejecuta <strong>Instalador_VendiaPOS_v1.0.exe</strong> en tu computadora con Windows y ábrelo desde
+                    tu Escritorio.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <h3>Usa tus 30 Días Gratis</h3>
+                <p>Ingresa con usuario <strong>admin</strong> y PIN <strong>1234</strong>. Carga tus productos y prueba
+                    todas las funciones sin límite.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <h3>Activa tu Licencia</h3>
+                <p>Envíanos tu <strong>ID de Equipo (VP-XXXX-XXXX)</strong> que aparece en Ajustes (F5) y recibe tu
+                    clave de activación al instante.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CENTRO DE SOPORTE TÉCNICO (SOLO CORREO / TICKETS Y GUÍAS) -->
+    <section class="pricing-bg" id="soporte">
+        <div class="section-title">
+            <h2>Centro de Soporte Técnico</h2>
+            <p>¿Necesitas ayuda para configurar tu impresora térmica, migrar tus datos o reasignar tu licencia? Envíanos
+                tu solicitud y te atendemos por correo.</p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 3rem;">
+            <div class="card">
+                <div class="card-icon">
+                    <i data-lucide="mail"></i>
+                </div>
+                <h3>Tickets por Correo Electrónico</h3>
+                <p>Envía tu consulta desde el formulario inferior con los datos de tu equipo y recibirás respuesta
+                    detallada en tu correo.</p>
+                <a href="#form-soporte" class="btn-plan" style="background:var(--primary); margin-top:1rem;">
+                    <i data-lucide="send" class="icon-inline"></i>Abrir Formulario
+                </a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i data-lucide="monitor-smartphone"></i>
+                </div>
+                <h3>Asistencia Remota en tu PC</h3>
+                <p>Si agendamos una sesión técnica para instalar tu impresora térmica o importar tu inventario Excel,
+                    nos conectamos mediante AnyDesk.</p>
+                <a href="https://anydesk.com/es/downloads/windows" target="_blank" class="btn-plan"
+                    style="margin-top:1rem;">
+                    <i data-lucide="external-link" class="icon-inline"></i>Descargar AnyDesk
+                </a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#fef3c7; color:#d97706;">
+                    <i data-lucide="shield-alert"></i>
+                </div>
+                <h3>Respaldos y Recuperación</h3>
+                <p>VendiaPOS guarda copias automáticas cada vez que cierras el sistema en
+                    <code>Documentos\Respaldos_VendiaPOS</code> para proteger tu información.</p>
+                <a href="#faq-soporte" class="btn-plan" style="background:#334155; margin-top:1rem;">
+                    <i data-lucide="help-circle" class="icon-inline"></i>Ver Guías Rápidas
+                </a>
+            </div>
+        </div>
+
+        <div class="support-layout" id="faq-soporte">
+            <!-- PREGUNTAS FRECUENTES -->
+            <div class="faq-box">
+                <h3>Preguntas Frecuentes</h3>
+
+                <details open>
+                    <summary>Windows muestra "Windows protegió su PC" al abrir el instalador</summary>
+                    <p>Es normal en programas nuevos sin certificado comercial de Microsoft. Haz clic en <strong>"Más
+                            información"</strong> y luego en el botón <strong>"Ejecutar de todas formas"</strong> para
+                        iniciar la instalación con normalidad.</p>
+                </details>
+
+                <details>
+                    <summary>¿Cómo configuro mi impresora térmica de 58mm o 80mm?</summary>
+                    <p>Instala primero el driver de tu impresora en Windows, abre VendiaPOS, presiona <strong>Ajustes
+                            [F5]</strong>, selecciona el nombre de tu impresora en la lista, elige el ancho de papel
+                        (58mm u 80mm) y haz clic en <strong>Imprimir Ticket de Prueba</strong>.</p>
+                </details>
+
+                <details>
+                    <summary>¿Dónde se guardan mis productos y ventas si formateo mi PC?</summary>
+                    <p>Cada vez que cierras VendiaPOS se crea un respaldo automático en
+                        <code>Documentos\Respaldos_VendiaPOS</code>. Copia esa carpeta a una memoria USB antes de
+                        formatear y podrás restaurar todo en segundos.</p>
+                </details>
+
+                <details>
+                    <summary>Cambié de computadora, ¿puedo pasar mi licencia?</summary>
+                    <p>Sí. Completa el formulario de soporte técnico indicando tu licencia anterior y el nuevo
+                        <strong>ID de Equipo (VP-XXXX-XXXX)</strong> para reasignarla sin costo.</p>
+                </details>
+            </div>
+
+            <!-- FORMULARIO DE TICKET DE SOPORTE CON EMAILJS -->
+            <div class="ticket-box">
+                <h3>Enviar Solicitud de Soporte</h3>
+                <p class="ticket-sub">Completa tus datos y te responderemos a tu correo a la brevedad.</p>
+
+                <form id="form-soporte" onsubmit="enviarSolicitudSoporte(event)">
+                    <label for="sup-negocio">Nombre de tu Negocio *</label>
+                    <input type="text" id="sup-negocio" name="negocio" required
+                        placeholder="Ej. Abarrotes La Esperanza">
+
+                    <label for="sup-correo">Tu Correo Electrónico *</label>
+                    <input type="email" id="sup-correo" name="correo_cliente" required
+                        placeholder="Ej. contacto@minegocio.com">
+
+                    <label for="sup-equipo">ID de Equipo o Licencia (opcional)</label>
+                    <input type="text" id="sup-equipo" name="equipo" placeholder="Ej. VP-1234-ABCD">
+
+                    <label for="sup-tipo">Motivo de consulta *</label>
+                    <select id="sup-tipo" name="tipo" required>
+                        <option value="Configuración de impresora / cajón">Configuración de impresora / cajón</option>
+                        <option value="Importación de inventario Excel">Importación de inventario Excel</option>
+                        <option value="Activación o cambio de PC de licencia">Activación o cambio de PC de licencia
+                        </option>
+                        <option value="Respaldo o recuperación de datos">Respaldo o recuperación de datos</option>
+                        <option value="Reportar un error en el sistema">Reportar un error en el sistema</option>
+                    </select>
+
+                    <label for="sup-mensaje">Describe tu duda o problema *</label>
+                    <textarea id="sup-mensaje" name="mensaje" rows="4" required
+                        placeholder="Cuéntanos qué sucede o qué modelo de impresora/lector usas..."></textarea>
+
+                    <button type="submit" id="btn-enviar-soporte" class="btn-plan"
+                        style="background:var(--primary); border:none; cursor:pointer; font-size:0.95rem;">
+                        <i data-lucide="send" class="icon-inline"></i>Enviar Solicitud de Soporte
+                    </button>
+
+                    <div id="soporte-estado"
+                        style="display:none; margin-top:12px; padding:10px 12px; border-radius:8px; font-size:0.88rem; font-weight:600;">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>VendiaPOS</strong> — Software Punto de Venta para Windows • Versión 1.0</p>
+        <p style="margin-top:0.4rem;">Descargas, Licencias y Soporte Técnico • Atención a todo México</p>
+    </footer>
+
+    <!-- MODAL DE PAGO POR TRANSFERENCIA BANCARIA -->
+    <div id="modal-transferencia"
+        style="display:none; position:fixed; inset:0; background:rgba(15,23,42,0.75); z-index:200; align-items:center; justify-content:center; padding:16px;">
+        <div
+            style="background:#fff; color:#0f172a; max-width:460px; width:100%; border-radius:14px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.35);">
+            <h3 id="transf-titulo" style="margin-bottom:6px; font-size:1.25rem; font-weight:800;">Pago por Transferencia
+            </h3>
+            <p id="transf-detalle" style="font-size:0.92rem; color:#475569; margin-bottom:14px;"></p>
+
+            <div
+                style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; font-size:0.9rem; margin-bottom:14px;">
+                <div style="margin-bottom:4px;"><strong>Banco:</strong> FONDEADORA</div>
+                <div
+                    style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+                    <span><strong>CLABE / Cuenta:</strong> <span id="transf-clabe">699 180 0000 0803 7429</span></span>
+                    <button type="button" onclick="copiarClabe()"
+                        style="padding:4px 10px; font-size:0.78rem; font-weight:700; border:1px solid #cbd5e1; border-radius:6px; background:#fff; color:#1e293b; cursor:pointer;">
+                        Copiar
+                    </button>
+                </div>
+                <div><strong>Titular:</strong> HÉCTOR OMAR NAVA GONZÁLEZ</div>
+                <div id="transf-copiado"
+                    style="display:none; margin-top:6px; font-size:0.8rem; color:#16a34a; font-weight:700;">
+                    CLABE / cuenta copiada al portapapeles.
+                </div>
+            </div>
+
+            <label for="transf-equipo" style="display:block; font-size:0.85rem; font-weight:700; margin-bottom:4px;">
+                ID de Equipo (desde Ajustes [F5])
+            </label>
+            <input id="transf-equipo" type="text" placeholder="Ej. VP-1234-ABCD"
+                style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:16px; font-size:0.95rem; color:#0f172a;" />
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a id="transf-btn-wa" href="#" target="_blank"
+                    style="flex:1; text-align:center; background:#16a34a; color:#fff; padding:10px 14px; border-radius:8px; font-weight:700; text-decoration:none;">
+                    Enviar comprobante por WhatsApp
+                </a>
+                <button type="button" onclick="cerrarModalTransferencia()"
+                    style="padding:10px 14px; border:1px solid #cbd5e1; background:#fff; color:#334155; border-radius:8px; font-weight:700; cursor:pointer;">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Inicializar EmailJS (reemplaza con tu Public Key real)
+        emailjs.init({
+            publicKey: "elAFYAd2TZXWWakdS"
+        });
+
+        let planActual = { nombre: "", monto: "" };
+
+        function obtenerPrecioVigente(precioNormal, precioPromo) {
+            return document.body.classList.contains("promo") ? precioPromo : precioNormal;
+        }
+
+        function abrirModalTransferencia(nombrePlan, monto) {
+            planActual = { nombre: nombrePlan, monto: monto };
+            document.getElementById("transf-titulo").textContent = `${nombrePlan} — $${monto} MXN`;
+            document.getElementById("transf-detalle").textContent =
+                `Realiza tu transferencia por $${monto} MXN y envía tu comprobante junto con tu ID de Equipo para recibir tu clave.`;
+            document.getElementById("transf-equipo").value = "";
+            document.getElementById("transf-copiado").style.display = "none";
+            actualizarEnlaceWhatsApp();
+            document.getElementById("modal-transferencia").style.display = "flex";
+            document.getElementById("transf-equipo").focus();
+        }
+
+        function actualizarEnlaceWhatsApp() {
+            const idEquipo = document.getElementById("transf-equipo").value.trim();
+            const mensaje =
+                `Hola, realicé transferencia por $${planActual.monto} MXN para ${planActual.nombre} de VendiaPOS.` +
+                (idEquipo ? ` ID de Equipo: ${idEquipo}.` : " Adjunto mi comprobante.");
+            document.getElementById("transf-btn-wa").href =
+                `https://wa.me/5215623620011?text=${encodeURIComponent(mensaje)}`;
+        }
+
+        function copiarClabe() {
+            const clabe = document.getElementById("transf-clabe").textContent.trim();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(clabe).then(() => {
+                    document.getElementById("transf-copiado").style.display = "block";
+                });
+            }
+        }
+
+        function cerrarModalTransferencia() {
+            document.getElementById("modal-transferencia").style.display = "none";
+        }
+
+        function enviarSolicitudSoporte(e) {
+            e.preventDefault();
+
+            const btn = document.getElementById("btn-enviar-soporte");
+            const estado = document.getElementById("soporte-estado");
+            const form = document.getElementById("form-soporte");
+
+            btn.disabled = true;
+            btn.style.opacity = "0.7";
+            btn.textContent = "Enviando solicitud...";
+            estado.style.display = "none";
+
+            const parametros = {
+                negocio: document.getElementById("sup-negocio").value.trim(),
+                correo_cliente: document.getElementById("sup-correo").value.trim(),
+                equipo: document.getElementById("sup-equipo").value.trim() || "No especificado",
+                tipo: document.getElementById("sup-tipo").value,
+                mensaje: document.getElementById("sup-mensaje").value.trim()
+            };
+
+            // Reemplaza con tu Service ID y Template ID reales
+            emailjs.send("service_mqy5i4o", "template_ybuz254", parametros)
+                .then(function () {
+                    estado.style.display = "block";
+                    estado.style.background = "#dcfce7";
+                    estado.style.color = "#166534";
+                    estado.textContent = "Solicitud enviada correctamente. Te responderemos a tu correo a la brevedad.";
+                    form.reset();
+                })
+                .catch(function (error) {
+                    console.error("Error EmailJS:", error);
+                    estado.style.display = "block";
+                    estado.style.background = "#fee2e2";
+                    estado.style.color = "#991b1b";
+                    estado.textContent = "No se pudo enviar la solicitud en este momento. Verifica tu conexión e intenta nuevamente.";
+                })
+                .finally(function () {
+                    btn.disabled = false;
+                    btn.style.opacity = "1";
+                    btn.innerHTML = '<i data-lucide="send" class="icon-inline"></i>Enviar Solicitud de Soporte';
+                    lucide.createIcons();
+                });
+        }
+
+        document.getElementById("transf-equipo").addEventListener("input", actualizarEnlaceWhatsApp);
+        document.getElementById("modal-transferencia").addEventListener("click", function (e) {
+            if (e.target === this) cerrarModalTransferencia();
+        });
+    </script>
+
+</body>
+
+</html>
