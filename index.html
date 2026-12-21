@@ -16,12 +16,8 @@
 <body class="promo">
 
     <header>
-        <!-- <div class="logo">
-            <i data-lucide="store" style="color:#38bdf8; width:26px; height:26px;"></i>
-            Vendia<span>POS</span>
-        </div> -->
         <div class="logo">
-            <img src="./img/VendiaPOS.png" alt="Logo VendiaPOS" style="width:30px; height:30px; object-fit:contain;">
+            <img src="./img/VendiaPOS_.png" alt="Logo VendiaPOS" style="width:30px; height:30px; object-fit:contain;">
             Vendia<span>POS</span>
         </div>
 
@@ -45,7 +41,7 @@
             Windows. Sin depender de Internet para vender.</p>
 
         <div class="cta-group">
-            <a href="./Instalador_VendiaPOS_v1.0.exe" download="Instalador_VendiaPOS_v1.0.exe" class="btn-primary"
+            <a href="https://github.com/HectorOmar5/vendiapos/releases/download/v1.0.0/Instalador_VendiaPOS_v1.0.exe" class="btn-primary"
                 onclick="document.getElementById('aviso-descarga').style.display='flex';">
                 <i data-lucide="download" class="icon-btn"></i>Descargar Instalador (v1.0)
             </a>
@@ -443,7 +439,6 @@
     <script>
         lucide.createIcons();
 
-        // Inicializar EmailJS (reemplaza con tu Public Key real)
         emailjs.init({
             publicKey: "elAFYAd2TZXWWakdS"
         });
@@ -508,7 +503,6 @@
                 mensaje: document.getElementById("sup-mensaje").value.trim()
             };
 
-            // Reemplaza con tu Service ID y Template ID reales
             emailjs.send("service_mqy5i4o", "template_ybuz254", parametros)
                 .then(function () {
                     estado.style.display = "block";
